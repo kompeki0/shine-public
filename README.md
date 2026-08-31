@@ -32,7 +32,7 @@ programmable line.
 | `docs/vendor-hid-protocol.md` | Vendor-defined HID interface needed to understand and implement a configurator |
 | `docs/reproducibility-report.md` | Independent-source ERC/DRC, physical-pin, build and privacy verification |
 | `docs/file-manifest.md` | Complete file inventory and inclusion rationale |
-| `LICENSE` | Root licensing scope and unresolved hardware-license notice |
+| `LICENSE` | Root licensing scope for hardware, firmware and excluded product works |
 
 ## Hardware
 
@@ -152,15 +152,15 @@ be implemented from that document and the firmware source.
 
 ## License
 
-- Firmware: MIT, in `firmware/LICENSE`.
-- Hardware: **not yet licensed**, in `hardware/LICENSE`.
-- Root/documentation scope: described in `LICENSE`.
+- Electronic hardware in `hardware/`: CERN Open Hardware Licence Version 2 -
+  Permissive (`CERN-OHL-P-2.0`); see `hardware/LICENSE`.
+- Firmware in `firmware/`: MIT License; see `firmware/LICENSE`.
+- `tools/verify_hardware.py` and `docs/vendor-hid-protocol.md`: MIT License.
+- Other explanatory/audit documents: no separate open-content licence granted.
 
-pid.codes requires recognized licenses for both hardware and software when a
-project includes both. The owner must choose and approve the hardware and
-documentation license before publishing this directory or opening an
-application. `CERN-OHL-P-2.0` is recorded only as a candidate for review; it
-has not been adopted automatically.
+Enclosure, keycap, artwork, product branding, and other mechanical designs are
+not included in this open-source release unless explicitly stated. Trademark
+rights are not granted. See the root `LICENSE` notice for the exact scope.
 
-Consequently this directory is technically reproducible but is not yet
-license-complete for pid.codes.
+The firmware copyright/provenance review is recorded in
+`docs/firmware-provenance-audit.md`.

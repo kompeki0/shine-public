@@ -1,12 +1,20 @@
 # Licensing notice
 
-This source set contains separately scoped hardware and firmware works.
+Copyright (c) 2026 kompeki and shine! keyboard project contributors.
 
-- `firmware/`: MIT License; see `firmware/LICENSE`.
-- `hardware/`: license decision pending; see `hardware/LICENSE`.
-- Documentation in `docs/` and this README: no license has yet been selected.
+This public source set contains separately licensed works:
 
-This root notice is intentionally not an open-source license for the hardware.
-pid.codes requires recognized licenses for both hardware and software when a
-project contains both. The owner must approve and install the final hardware
-and documentation licensing terms before publication or application.
+- All electronic hardware design files under `hardware/` are Covered Source
+  under the CERN Open Hardware Licence Version 2 - Permissive
+  (`CERN-OHL-P-2.0`). The complete, unmodified licence text is in
+  `hardware/LICENSE`.
+- All software under `firmware/`, `tools/verify_hardware.py`, and the associated
+  firmware protocol document `docs/vendor-hid-protocol.md` are licensed under
+  the MIT License. The complete licence text is in `firmware/LICENSE`.
+- The remaining root and `docs/` explanatory/audit documents are provided for
+  inspection with this source set but are not granted a separate open-content
+  licence by this notice.
+
+Enclosure, keycap, artwork, product branding, logos, trademarks, and other
+mechanical or product designs are not included in this open-source release
+unless explicitly stated. No trademark rights are granted by either licence.

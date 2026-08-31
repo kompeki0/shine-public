@@ -9,14 +9,15 @@ Scope: only the files under this `pidcodes-source` directory
 - Firmware test-identity clean build: **PASS**
 - Production identity safety gate: **PASS (rejected while unallocated)**
 - Secret/privacy scan: **PASS; no secret or private/order identifier found**
-- License completeness: **FAIL; hardware and documentation licenses require owner approval**
+- Firmware provenance audit: **PASS; no incompatible third-party code identified**
+- Hardware/software license completeness: **PASS; CERN-OHL-P-2.0 + MIT**
 - Public repository prerequisite: **PENDING**
 
 **PID.CODES READY: NO**
 
-The source set is technically self-contained. It is not application-ready
-until the owner selects a recognized OSHW license, selects documentation terms,
-publishes this directory in a public source repository, and confirms the
+The source set is technically self-contained and now license-complete for its
+electronic hardware and software. It is not application-ready until the owner
+publishes this directory in a public source repository and confirms the
 requested non-reserved PID immediately before opening the pid.codes pull
 request.
 
@@ -133,16 +134,19 @@ products were removed after recording the results.
 | KiCad `.kicad_prl`, backups and autosaves | User-local UI state and temporary data; not required to open/edit the project. |
 | Standard KiCad libraries and SDCC/WCHISPStudio binaries | External toolchain dependencies, not project-authored source and not redistributed. |
 
-## License and application blockers
+## Licence and application status
 
-1. `hardware/LICENSE` is intentionally a placeholder and grants no OSHW
-   license. The owner must approve a recognized license. CERN-OHL-P-2.0 is a
-   candidate only.
-2. Documentation licensing is also unresolved in root `LICENSE`.
-3. This directory must be published at a stable public source URL.
-4. Immediately before the pull request, choose an unused, non-reserved PID and
+The owner selected CERN-OHL-P-2.0 for the complete `hardware/` Covered Source
+and retained MIT for the project-authored firmware. The unmodified licence
+texts and root scope notice are installed. The firmware provenance audit found
+no incompatible third-party source; see `firmware-provenance-audit.md`.
+
+Remaining application blockers:
+
+1. This directory must be published at a stable public source URL.
+2. Immediately before the pull request, choose an unused, non-reserved PID and
    update the application entry. `PID_CODES_PID_PLACEHOLDER` is not a PID.
-5. After allocation is accepted, update `firmware/config/usb-identity.json`
+3. After allocation is accepted, update `firmware/config/usb-identity.json`
    with the assigned pair and evidence, run the production clean build, and
    validate one physical production-identity sample before sale.
 

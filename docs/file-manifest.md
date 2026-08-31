@@ -1,6 +1,6 @@
 # Complete file manifest
 
-This source set contains 57 published files. Generated build outputs are not
+This source set contains 58 published files. Generated build outputs are not
 counted and are removed/ignored.
 
 ## Root and documentation
@@ -12,6 +12,7 @@ counted and are removed/ignored.
 | `README.md` | Device, hardware, firmware, flashing, VID/PID and license instructions | Required entry point for independent inspection and reproduction |
 | `THIRD_PARTY.md` | External references and non-redistributed tool attribution | Clarifies source provenance and external dependencies |
 | `docs/file-manifest.md` | Complete inventory and inclusion rationale | Required public-set audit trail |
+| `docs/firmware-provenance-audit.md` | Firmware copyright/origin and upstream similarity audit | Supports the owner's decision to distribute the firmware under MIT |
 | `docs/reproducibility-report.md` | ERC/DRC, physical-pin, build, privacy and readiness results | Records evidence that the extracted set is self-contained |
 | `docs/vendor-hid-protocol.md` | Vendor HID frame, commands and bootloader handoff | Needed to understand interface 1 without publishing the Web Studio |
 | `tools/verify_hardware.py` | Source-only U1/U2/J1 and local-footprint checker | Makes the critical physical-pin audit repeatable from this set |
@@ -20,7 +21,7 @@ counted and are removed/ignored.
 
 | File | Purpose | Why required |
 |---|---|---|
-| `hardware/LICENSE` | Hardware-license placeholder and owner decision notice | Prevents accidental license claims and identifies the pid.codes blocker |
+| `hardware/LICENSE` | Unmodified CERN-OHL-P-2.0 licence text | Grants the recognized permissive OSHW licence selected by the owner |
 | `hardware/fp-lib-table` | Project-relative custom footprint library registration | Keeps footprint reassignment/editing free of broken parent-tree paths |
 | `hardware/sym-lib-table` | Project-relative custom symbol library registration | Resolves the audited CH552T symbol in another KiCad installation |
 | `hardware/shine-keyboard-revb.kicad_pro` | KiCad 10 project settings | Normal project entry point and schematic/PCB settings |
