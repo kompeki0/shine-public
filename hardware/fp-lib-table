@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "shine-keyboard")(type "KiCad")(uri "${KIPRJMOD}/shine-keyboard.pretty")(options "")(descr "Project-local Rev.B footprints"))
+)

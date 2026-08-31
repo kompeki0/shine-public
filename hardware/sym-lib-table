@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "shine-keyboard-revb")(type "KiCad")(uri "${KIPRJMOD}/shine-keyboard-revb.kicad_sym")(options "")(descr "Project-local audited CH552T Rev.B symbol"))
+)

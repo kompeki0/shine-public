@@ -1,0 +1,15 @@
+# Firmware build outputs
+firmware/build/
+firmware/reports/
+firmware/include/factory_default.inc
+firmware/include/usb_identity.inc
+
+# KiCad user-local and rescue/backup data
+*.kicad_prl
+*-backups/
+_autosave-*
+~*
+
+# Python caches
+__pycache__/
+*.pyc

@@ -1,0 +1,206 @@
+(footprint "MX_Hotswap_1U_CPG151101S11_16"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Kailh CPG151101S11-16 bottom SMT hot-swap socket with plate-mounted MX switch")
+	(property "Reference" "SW**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "51de3d86-8ba1-4ce8-a5a1-4afe82442672")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CPG151101S11-16 / MX 1U"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b5a18d22-742b-4a5f-84f2-f0ec76d61d36")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "65b287c8-027f-4a04-8564-130f97108c89")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "18e7e1ff-17c2-4efa-8c63-3e851cf5e6d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9 -9)
+		(end 9 -9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "1bd228fb-0185-4fcd-ae12-c46773d63cfb")
+	)
+	(fp_line
+		(start -9 9)
+		(end -9 -9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6afd6e77-ed74-437a-9a36-2be835abb6b1")
+	)
+	(fp_line
+		(start 9 -9)
+		(end 9 9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "9b1b26da-9881-4f98-ac0e-7c72c7d81e8d")
+	)
+	(fp_line
+		(start 9 9)
+		(end -9 9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "49c6c0f8-9aaa-4d9f-b1ff-608ace4d654d")
+	)
+	(fp_line
+		(start -7.35 -6.6)
+		(end 8.6 -6.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f01cb166-ddf7-4b98-bfb6-82e9c7aef3a8")
+	)
+	(fp_line
+		(start -7.35 -0.6)
+		(end -7.35 -6.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7e934d41-490c-4419-bad6-aec311fe955a")
+	)
+	(fp_line
+		(start 8.6 -6.6)
+		(end 8.6 -0.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9a1c2554-2512-416e-8793-033daf2f3a18")
+	)
+	(fp_line
+		(start 8.6 -0.6)
+		(end -7.35 -0.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4376804c-ecbd-4a9e-8944-96f4427145bf")
+	)
+	(fp_line
+		(start -7.2 -6.45)
+		(end 8.45 -6.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "78d62d4e-5fc6-4b93-a42b-4021e7308c09")
+	)
+	(fp_line
+		(start -7.2 -0.75)
+		(end -7.2 -6.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "96f267ca-53f0-460c-bd1a-36b6de305126")
+	)
+	(fp_line
+		(start 8.45 -6.45)
+		(end 8.45 -0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "af5defae-9c47-4e9d-af9e-8e2a687ebe2f")
+	)
+	(fp_line
+		(start 8.45 -0.75)
+		(end -7.2 -0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0fa7970a-ec77-4bc8-b11d-283fc0a3efa2")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.54 -5.08)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c39fad27-d635-4719-ad21-5f409b0c2339")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5692092c-80e3-4e2a-a3f1-3519c83029b4")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.81 -2.54)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9539a1ea-d031-436b-b974-bbd398a7943f")
+	)
+	(pad "1" smd rect
+		(at -5.815 -5.08)
+		(size 2.55 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "6dd997f5-4126-4702-a86d-9f3d31b61ac6")
+	)
+	(pad "2" smd rect
+		(at 7.085 -2.54)
+		(size 2.55 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "bd99d421-7371-47ce-ad86-784e7a241260")
+	)
+	(embedded_fonts no)
+)

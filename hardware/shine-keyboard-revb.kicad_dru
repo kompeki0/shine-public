@@ -1,0 +1,13 @@
+(version 1)
+
+(rule "USB Full Speed data width"
+  (condition "A.NetName == '/USB_D+' || A.NetName == '/USB_D-' || A.NetName == '/USB_DP_CONN' || A.NetName == '/USB_DM_CONN'")
+  (constraint track_width (min 0.20mm) (opt 0.20mm)))
+
+(rule "USB Full Speed data clearance"
+  (condition "A.NetName == '/USB_D+' || A.NetName == '/USB_D-' || A.NetName == '/USB_DP_CONN' || A.NetName == '/USB_DM_CONN'")
+  (constraint clearance (min 0.10mm)))
+
+(rule "VBUS trunk width"
+  (condition "A.NetName == '/VBUS'")
+  (constraint track_width (min 0.20mm) (opt 0.30mm)))

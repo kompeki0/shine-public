@@ -1,0 +1,40 @@
+{
+  "format": "shine-9key-config",
+  "version": 3,
+  "device": { "keys": 9, "layers": 3 },
+  "settings": {
+    "debounceMs": 5,
+    "macroPressMs": 20,
+    "tapHoldMs": 200,
+    "shineMode": true,
+    "shineHostProfile": "windows-jis"
+  },
+  "keymap": [
+    [
+      { "type": "key", "modifiers": 0, "usage": 22 },
+      { "type": "key", "modifiers": 0, "usage": 11 },
+      { "type": "key", "modifiers": 0, "usage": 12 },
+      { "type": "key", "modifiers": 0, "usage": 17 },
+      { "type": "key", "modifiers": 0, "usage": 8 },
+      { "type": "key", "modifiers": 2, "usage": 30 },
+      { "type": "key", "modifiers": 0, "usage": 53 },
+      { "type": "key", "modifiers": 0, "usage": 44 },
+      { "type": "key", "modifiers": 0, "usage": 40 }
+    ],
+    [
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }
+    ],
+    [
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }, { "type": "transparent" },
+      { "type": "transparent" }
+    ]
+  ],
+  "macros": [[], [], [], []]
+}

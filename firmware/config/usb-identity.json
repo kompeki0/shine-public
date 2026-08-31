@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "status": "test-only-unallocated",
+  "vendor_id": "0x1209",
+  "product_id": "0x0001",
+  "manufacturer": "kompeki",
+  "product": "shine! keyboard",
+  "allocation_evidence": null,
+  "production_pid": "PID_CODES_PID_PLACEHOLDER",
+  "warning": "TEST ONLY / NOT FOR DISTRIBUTION OR SALE. Replace only after the pid.codes allocation is accepted."
+}
